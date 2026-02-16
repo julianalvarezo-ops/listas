@@ -1,0 +1,23 @@
+# M3U Playlist - Canales en Español
+
+# **News/Information Channels**
+# For news and information.
+# EXTM3U
+# EXTINF:-1, CNN Español
+http://example.com/cnn_espanol
+# EXTINF:-1, Telemundo
+http://example.com/telemundo
+
+# **Cooking Programs**
+# For cooking enthusiasts.
+# EXTINF:-1, Food Network en Español
+http://example.com/foodnetwork_espanol
+# EXTINF:-1, Cocina Abierta
+http://example.com/cocina_abierta
+
+# **Adult/Erotic Movies**
+# For adult content.
+# EXTINF:-1, Canal Erótico
+http://example.com/canal_erotico
+# EXTINF:-1, Cine X
+http://example.com/cine_x
